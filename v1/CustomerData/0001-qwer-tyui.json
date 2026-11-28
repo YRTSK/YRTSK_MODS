@@ -73,8 +73,7 @@
 		"YRTSK_ExoVault",
 		"YRTSK_BOSS_Incinerator",
 		"YRTSK_SET_Deathgrip",
-		"YRTSK_Pathogen_Pack",
-		"YRTSK_Basebuilding"
+		"YRTSK_Pathogen_Pack"
     ],
     "enable_ip_notify": 1,
     "enable_servername_notify": 1,
