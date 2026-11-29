@@ -53,7 +53,8 @@
 		"YRTSK_BOSS_Hybrid",
 		"YRTSK_BOSS_Hornet",
 		"YRTSK_Wasp_Spy",
-		"YRTSK_Drone_Support"
+		"YRTSK_Drone_Support",
+		"YRTSK_Basebuilding"
     ],
     "enable_ip_notify": 1,
     "enable_servername_notify": 1,
