@@ -16,7 +16,8 @@
 		"YRTSK_ExoSoldier",
 		"YRTSK_Wasp_Olympus",
 		"YRTSK_Furniture_Pack",
-		"YRTSK_StaticProps_2"
+		"YRTSK_StaticProps_2",
+		"YRTSK_Basebuilding"
     ],
     "enable_ip_notify": 1,
     "enable_servername_notify": 1,
