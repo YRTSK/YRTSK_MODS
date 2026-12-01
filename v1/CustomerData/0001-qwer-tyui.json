@@ -74,7 +74,8 @@
 		"YRTSK_BOSS_Incinerator",
 		"YRTSK_SET_Deathgrip",
 		"YRTSK_Pathogen_Pack",
-		"YRTSK_Basebuilding"
+		"YRTSK_Basebuilding",
+		"YRTSK_Snowman_Teammate"
     ],
     "enable_ip_notify": 1,
     "enable_servername_notify": 1,
