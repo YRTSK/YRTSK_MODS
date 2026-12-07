@@ -75,7 +75,8 @@
 		"YRTSK_SET_Deathgrip",
 		"YRTSK_Pathogen_Pack",
 		"YRTSK_Basebuilding",
-		"YRTSK_Snowman_Teammate"
+		"YRTSK_Snowman_Teammate",
+		"YRTSK_Battle_Force"
     ],
     "enable_ip_notify": 1,
     "enable_servername_notify": 1,
