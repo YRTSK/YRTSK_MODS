@@ -18,6 +18,7 @@
 		"YRTSK_Wasp_DropShip",
 		"YRTSK_BOSS_Hybrid",
 		"YRTSK_BOSS_Rocky",
+		"YRTSK_Battle_Force"
     ],
     "enable_ip_notify": 1,
     "enable_servername_notify": 1,
