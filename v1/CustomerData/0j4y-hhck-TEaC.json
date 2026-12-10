@@ -27,7 +27,8 @@
         "YRTSK_CAT_Atlas",
         "YRTSK_Armory_Pack",
         "YRTSK_Pathogen_Pack",
-        "YRTSK_Basebuilding"
+        "YRTSK_Basebuilding",
+        "YRTSK_Battle_Force"
     ],
     "enable_ip_notify": 1,
     "enable_servername_notify": 1,
