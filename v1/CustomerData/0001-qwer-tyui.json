@@ -77,7 +77,8 @@
 		"YRTSK_Basebuilding",
 		"YRTSK_Snowman_Teammate",
 		"YRTSK_Battle_Force",
-		"YRTSK_Radar_Backpack"
+		"YRTSK_Radar_Backpack",
+		"YRTSK_Halo_Pack_5"
     ],
     "enable_ip_notify": 1,
     "enable_servername_notify": 1,
