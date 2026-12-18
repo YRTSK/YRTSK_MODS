@@ -20,7 +20,12 @@
         "YRTSK_Furniture_Pack",
         "YRTSK_Moto_Gryphon",
         "YRTSK_Wasp_Stellaris",
-        "YRTSK_Wasp_DropShip"
+        "YRTSK_Wasp_DropShip",
+		"YRTSK_Snowman_Teammate",
+		"YRTSK_Battle_Force",
+		"YRTSK_Arachnids_Pack",
+		"YRTSK_CAT_Atlas",
+		"YRTSK_Halo_Pack_5"
     ],
     "enable_ip_notify": 1,
     "enable_servername_notify": 1,
