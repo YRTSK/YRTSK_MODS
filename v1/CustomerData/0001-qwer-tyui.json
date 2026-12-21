@@ -79,7 +79,8 @@
 		"YRTSK_Battle_Force",
 		"YRTSK_Radar_Backpack",
 		"YRTSK_Halo_Pack_5",
-		"YRTSK_Arachnids_Pack"
+		"YRTSK_Arachnids_Pack",
+		"YRTSK_Mech_Ares"
     ],
     "enable_ip_notify": 1,
     "enable_servername_notify": 1,
