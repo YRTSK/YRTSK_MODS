@@ -28,7 +28,11 @@
         "YRTSK_Armory_Pack",
         "YRTSK_Pathogen_Pack",
         "YRTSK_Basebuilding",
-        "YRTSK_Battle_Force"
+        "YRTSK_Battle_Force",
+        "YRTSK_MA5C_WP",
+        "YRTSK_Arachnids_Pack",
+        "YRTSK_BOSS_Hornet",
+        "YRTSK_BOSS_Incinerator"
     ],
     "enable_ip_notify": 1,
     "enable_servername_notify": 1,
