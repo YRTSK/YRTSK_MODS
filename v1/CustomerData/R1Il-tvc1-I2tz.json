@@ -21,7 +21,8 @@
         "YRTSK_AlienPod",
         "YRTSK_BOSS_Incinerator",
         "YRTSK_Radar_Backpack",
-        "YRTSK_Basebuilding"
+        "YRTSK_Basebuilding",
+        "YRTSK_Mech_Ares"
     ],
     "enable_ip_notify": 1,
     "enable_servername_notify": 1,
